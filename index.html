@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Drill 2</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="container">
+        <div class="container text-center mt-5 p-5 bg-warning rounded">
+            <h2 class="text-white">Heat Index Checker!</h2>
+            <p class="text-muted">Enter the temperature and humidity to find the heat index!</p>
+            <label for="temperature">Temp</label>
+            <input type="number" class="form-control w-60 mx-auto" placeholder="Input Temperature (°C)" id="temperature">
+            <br>
+            <label for="humidityInput">Humidity</label>
+            <input type="number" class="form-control w-60 mx-auto" placeholder="Input Humidity (%)" id="humidity">
+            <br>
+            <button class="btn btn-primary" onclick="calculateHeatIndex()">Calculate Heat Index</button>
+            <div id="heatIndexResult"></div>
+
+        
+    </div>
+
+    <footer class="bg-dark text-white text-center py-1 fixed-bottom">
+        <p>&copy; Ajs Drill 2.</p>
+    </footer>
+    </div>
+
+    <script src="main.js"></script>
+</body>
+</html>
